@@ -15,8 +15,3 @@ graph TD
     C -- Hayır --> G[Eleman Bulunamadı]
     E --> H[Bitiş]
     G --> H[Bitiş]
-```
-
-## Avantajları ve Dezavantajları
-* **Avantajı:** Verilerin sıralı olması gerekmez. Uygulaması ve anlaması çok kolaydır.
-* **Dezavantajı:** 1 milyon elemanlı bir listede aradığın şey en sondaysa 1 milyon kontrol yapar. Veri büyüdükçe yavaşlar.
