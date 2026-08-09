@@ -8,7 +8,7 @@ Bubble Sort, komşu elemanları karşılaştırıp yer değiştirerek çalışan
 graph TD
     A[Başla: Düzensiz Dizi] --> B[Dizi Başından Başla: i = 0]
     B --> C{i < Dizi Uzunluğu - 1?}
-    C -- Evet --> D{Dizi[i] > Dizi[i+1]?}
+    C -- Evet --> D{Soldaki Eleman > Sağdaki Eleman?}
     D -- Evet --> E[Elemanların Yerini Değiştir]
     D -- Hayır --> F[i = i + 1]
     E --> F
